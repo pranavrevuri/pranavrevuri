@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sai Pranav Revuri
 
-I study **Computer Science and Math** at the **University of Florida**, and I like building projects and **AI systems that run efficiently**.
+I study **Computer Science and Math** at the **University of Florida**, and I enjoy building projects and **AI systems that run efficiently**.
 
 ## 🚀 Top Projects
 
